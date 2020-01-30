@@ -1,20 +1,24 @@
-## Initial Setup
-**(1.)** Install [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) 
+# Setup
+ Instructions to install the plugin.
 
-`This plugin is necessary to be able to listen the TabCompletion Event, without this the plugin cannot load or may be 
-unstable (or the TabCompletion will not be protected).`
+## **1.Dependencies and Requirements**
 
-If you're running **1.14**, use the [latest dev build](http://ci.dmulloy2.net/job/ProtocolLib%20Gradle/lastStableBuild/)
+Make sure to have Spigot 1.8x or BungeeCord latest build to run this plugin.
 
-If you're running **1.8** through **1.13**, use the [latest release](https://www.spigotmc.org/resources/protocollib.1997/download?version=241216)
+Then download ProtocolLib libary in order to work, otherwise you will recive a error that can crash the plugin, or cause the plugin to work unstable... So verify that you have up to date ProtocolLib for HideMyPlugins.
 
-The **1.7** Version Is not supported in **HideMyPlugins**, but that dosen't say that can't work, you can try. If you're using Spigot/Bukkit 1.7 use [3.7.0 release](https://github.com/dmulloy2/ProtocolLib/releases/tag/3.7.0)
+If you're running 1.15, use the [latest dev build](http://ci.dmulloy2.net/job/ProtocolLib%20Gradle/lastStableBuild/)
 
-**(2.)** Once you have ProtocolLib installed correctly, go to my personal [Jenkins](https://hub.gamerexde.pro/jenkins) or [SpigotMC](https://www.spigotmc.org/resources/%E2%9C%A6%E2%80%B9hidemyplugins%E2%80%BA%E2%9C%A6.37235/) and download the latest successful build.
+If you're running 1.8 through 1.13, use the [latest release](https://www.spigotmc.org/resources/protocollib.1997/download?version=241216)
 
-[![Build Status](https://hub.gamerexde.pro/jenkins/job/HideMyPlugins/badge/icon)](https://hub.gamerexde.pro/jenkins/job/HideMyPlugins/)
+The 1.7 Version Is not supported in HideMyPlugins, but that dosen't say that can't work, you can try. If you're using Spigot/Bukkit 1.7 use [3.7.0 release](https://github.com/dmulloy2/ProtocolLib/releases/tag/3.7.0)
 
-**(3.)** The instalation its very easy, just drop it to the plugins folder, use /pl to verify that you have installed correctly and if its on red may be an error, `make sure you have all the dependencies and minimal requirements to run this plugin`. 
+## **2. Download the Plugin**
 
-**(4.)** OPTIONAL: Edit the [config.yml](https://github.com/Gamerexde/HideMyPlugins/blob/master/src/main/resources/config.yml) located on `plugins/HideMyPlugins/config.yml` There you can see and add, edit or remove blocked commands. 
+To download the plugin go my personal [Jenkins](https://ci.gamerexde.com/job/HideMyPlugins/) or [SpigotMC](https://www.spigotmc.org/resources/%E2%9C%A6%E2%80%B9hidemyplugins%E2%80%BA%E2%9C%A6-bungeecord-and-spigot.37235/) and download the latest successful build.
 
+## **3. Instalation**
+
+Once you have it the instalation its very easy, just drop it to the plugins folder, use /pl to verify that you have installed correctly and if its on red that might be an error.
+
+> Take in mind that for BungeeCord Instalations SQLite is not available, you need a MySQL Server in order to run this plugin, otherwise it will not work. This may change on a future when I can implement SQLite to the plugin directly, but for now we're stuck with MySQL as a requirement for BungeeCord Instalations.
