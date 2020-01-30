@@ -1,0 +1,71 @@
+```yml
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+#   +-------------------------------------------------------------------------------+ #
+#    _____ _____ ____  _____ _____ __ __ _____ __    _____ _____ _____ _____ _____ _  #
+#    |  |  |     |    \|   __|     |  |  |  _  |  |  |  |  |   __|     |   | |   __|  #
+#    |     |-   -|  |  |   __| | | |_   _|   __|  |__|  |  |  |  |-   -| | | |__   |  #
+#    |__|__|_____|____/|_____|_|_|_| |_| |__|  |_____|_____|_____|_____|_|___|_____|  #
+#   +-------------------------------------------------------------------------------+ #
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+
+# # # # # # # # # # #
+#  +--------------+ #
+#      Database     #
+#  +--------------+ #
+# # # # # # # # # # #
+
+# SQLite (This option only works for Spigot. You will need to use MySQL if you use BungeeCord.)
+use-sqlite: true
+SQLite:
+  filename: "database"
+  table_name: "hmp"
+
+# MySQL
+use-mysql: false
+MySQL:
+  host: "localhost"
+  port: 3306
+  database: "hidemyplugins"
+  user: "user"
+  password: "123"
+  table_name: "hmp"
+
+# Don't touch anything of these unless you have knowlege.
+# Touching this configuration without knowing what this does
+# can result in the MySQL Connection to not start.
+#
+# This is an advanced option, if you know what are you doing this
+# option allows you to change the SQL protocol.
+database-driver: "jdbc:mysql://"
+database-class: "com.mysql.jdbc.Driver"
+
+# # # # # # # # # # #
+#  +--------------+ #
+#      Commands     #
+#  +--------------+ #
+# # # # # # # # # # #
+
+# This will notify everyone with the notify permission if a player
+# uses a blocked command.
+adminNotify: true
+
+# Here are some commands that are blocked to regular users.
+# You can add more commands to block if you like.
+blockedCommands:
+  - 'help'
+  - 'plugins'
+  - 'about'
+  - 'icanhasbukkit'
+  - 'bukkit'
+  - 'minecraft'
+  - '?'
+  - 'pl'
+  - 'ver'
+  - 'version'
+  - 'info'
+  - 'calc'
+  - 'eval'
+  - '/calc'
+  - '/eval'
+  - 'plugman'
+```
