@@ -1,0 +1,37 @@
+```yml
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+#   +-------------------------------------------------------------------------------+ #
+#    _____ _____ ____  _____ _____ __ __ _____ __    _____ _____ _____ _____ _____ _  #
+#    |  |  |     |    \|   __|     |  |  |  _  |  |  |  |  |   __|     |   | |   __|  #
+#    |     |-   -|  |  |   __| | | |_   _|   __|  |__|  |  |  |  |-   -| | | |__   |  #
+#    |__|__|_____|____/|_____|_|_|_| |_| |__|  |_____|_____|_____|_____|_|___|_____|  #
+#   +-------------------------------------------------------------------------------+ #
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+
+# # # # # # # # # # #
+#  +--------------+ #
+#      Messages     #
+#  +--------------+ #
+# # # # # # # # # # #
+
+#No permisions.
+noPerms: "&e&lHideMyPlugins> &7You don't have permissions..."
+
+# Deny message.
+blockMessage: '&e&lHideMyPlugins> &7Access Denied.'
+
+# Admin Notify Deny message.
+blockAdminNotifyMessage: '&e&lHideMyPlugins> &e{USER} &7tried to use a blocked command.'
+
+# Bungee Admin Notify Deny message.
+blockBungeeAdminNotifyMessage: '&e&lHideMyPlugins> &e{USER} &7tried to use a blocked command on server &e{SERVER}.'
+
+# # # # # # # # # # #
+#  +--------------+ #
+#       Title       #
+#  +--------------+ #
+# # # # # # # # # # #
+
+# Title Deny message.
+titleBlockMessage: '&eAccess Denied'
+```
