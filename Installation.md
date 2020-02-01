@@ -3,7 +3,7 @@
 
 ## **1. Dependencies and Requirements**
 
-Make sure to have **Spigot 1.8x** or **BungeeCord **latest build to run this plugin.
+Make sure to have **Spigot 1.8x** or **BungeeCord ** latest build to run this plugin.
 
 Then download **ProtocolLib** libary (if you run Spigot) in order to work, otherwise you will recive a error that can crash the plugin, or cause the plugin to work unstable... So verify that you have up to date ProtocolLib for HideMyPlugins.
 
