@@ -1,4 +1,4 @@
-![](https://www.spigotmc.org/attachments/logo-png.241364/)
+![](https://i.imgur.com/5VUVj5F.png/)
 # HideMyPlugins
 
 Hello! And welcome to the HideMyPlugins wiki!
