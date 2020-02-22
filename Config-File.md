@@ -52,9 +52,9 @@ database-class: "com.mysql.jdbc.Driver"
 tabCompletionLoggin: true
 
 # This option will enable/disable title alerts to players who use
-# the TAB COMPLETION method. I recomended that you turn this off if
-# you use MC 1.14 or newer, since this can annoy users...
-tabCompletionAlert: true
+# the TAB COMPLETION method. It is recomended that you turn this off
+# if you use MC 1.14 or newer, since this can annoy users...
+tabCompletionAlert: false
 
 # # # # # # # # # # #
 #  +--------------+ #
@@ -89,6 +89,33 @@ blockedCommands:
   - '/calc'
   - '/eval'
   - 'plugman'
+
+# Here you can whitelist commands that got blocked.
+# If a command is blocked like minecraft:tell you can unblock it here.
+whitelistedCommands:
+  - 'minecraft:tell'
+
+# # # # # # # # # # #
+#  +--------------+ #
+#       Sounds      #
+#  +--------------+ #
+# # # # # # # # # # #
+
+sounds:
+  # Enable or disable sounds.
+  enable-sounds: false
+
+  # Set the type of sound here, you can find a list of
+  # sounds here.
+  #
+  # If you use minecraft 1.9x - 1.15.2 or newer use this sound list.
+  # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+  #
+  # If you use minecraft 1.8x use this sound list.
+  # https://pastebin.com/ykhFMPuy
+  blocked-command-sound:
+    - 'ENTITY_ENDERMAN_SCREAM'
+    - 'ENTITY_ENDERMAN_DEATH'
 
 # # # # # # # # # # #
 #  +--------------+ #
